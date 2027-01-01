@@ -61,5 +61,5 @@ modules:
   # ---------------------------------------------------------------------------
 
   #- {file: "/opt/AmigaOS/pfs/v20.0/pfs3aio",                   rom: "E0"}
-  #- {file: "/opt/AmigaOS/fat95/4.0/68000/fat95", cpu: "68000", rom: "E0"}
-  #- {file: "/opt/AmigaOS/fat95/4.0/68020/fat95", cpu: "68020", rom: "E0"}
+  #- {file: "/opt/AmigaOS/fat95/6.0/68000/fat95", cpu: "68000", rom: "E0"}
+  #- {file: "/opt/AmigaOS/fat95/6.0/68020/fat95", cpu: "68020", rom: "E0"}
